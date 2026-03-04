@@ -1,0 +1,85 @@
+{
+  "name": "Booking & Scheduling",
+  "slug": "booking-scheduler",
+  "description": "Let customers book meetings from a public page, sync to Commander Calendar, and send confirmation emails — powered by Commander Calendar, Email, Contacts, and Automations. Replaces Calendly, Cal.com, and Acuity Scheduling.",
+  "category": "tool",
+  "framework": "react",
+  "tags": ["react", "typescript", "booking", "scheduling", "calendar", "appointments", "meetings", "availability"],
+  "is_featured": true,
+  "difficulty": "intermediate",
+  "estimated_time": "3-4 hours",
+  "commander_tools": ["Calendar", "Email", "Contacts", "Forms", "Tables", "Automations", "Connections"],
+  "app_type": "cx+ex",
+  "sections": [
+    {
+      "id": "event-types",
+      "name": "Event Types",
+      "purpose": "Manage event types: title, duration, location, buffer times, custom questions, booking window",
+      "contentQuestions": [
+        "What types of meetings do you offer (e.g., 30-min intro call, 60-min consultation)?",
+        "What location types do you support (video, phone, in-person)?",
+        "Do you need custom intake questions for bookers?",
+        "What buffer time do you need between meetings?"
+      ],
+      "designNotes": "Card grid of event types with duration badge, colour dot, and active toggle. Each card shows the public booking URL slug. Indigo #4F46E5 primary."
+    },
+    {
+      "id": "availability",
+      "name": "Availability",
+      "purpose": "Weekly availability editor with day/time grid, date overrides for holidays/blocks, timezone display",
+      "contentQuestions": [
+        "What are your default working hours?",
+        "Do availability windows differ by day of the week?",
+        "Do you need to block specific dates (holidays, conferences)?",
+        "What timezone should be the default?"
+      ],
+      "designNotes": "Weekly grid with Mon-Sun rows, draggable time blocks. Date override calendar with red blocked dates. Timezone selector prominent at top. Available slot preview in light blue #DBEAFE."
+    },
+    {
+      "id": "public-booking",
+      "name": "Public Booking Page",
+      "purpose": "Public booking page with date picker, available slot grid, guest details form, and confirmation",
+      "contentQuestions": [
+        "Should the public page show your branding or be minimal?",
+        "Do guests need to provide a phone number?",
+        "Should guests see timezone auto-detected or pick manually?",
+        "What confirmation message should guests see after booking?"
+      ],
+      "designNotes": "Clean, minimal public page. Calendar date picker on the left, time slot grid on the right. Guest form below with name, email, and custom questions. Confirmation screen with 'Add to Calendar' buttons for Google/Apple/Outlook. Mobile-first responsive design."
+    },
+    {
+      "id": "bookings-list",
+      "name": "Bookings List",
+      "purpose": "All bookings in a filterable list with status, guest info, date/time, and actions (cancel, reschedule, mark complete)",
+      "contentQuestions": [
+        "Do you need to filter bookings by event type?",
+        "Should hosts be able to add private notes to bookings?",
+        "Do you need to mark no-shows?",
+        "Should cancelled bookings be hidden or shown with a strike-through?"
+      ],
+      "designNotes": "Table view with status badges — confirmed #059669 green, pending #D97706 amber, cancelled #DC2626 red. Row click opens booking detail. Quick-action buttons for cancel and reschedule. Upcoming bookings sorted by soonest first."
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboard",
+      "purpose": "Booking metrics: upcoming bookings, total this week/month, popular times, cancellation rate, top event types",
+      "contentQuestions": [
+        "What time period should the dashboard default to (this week, this month)?",
+        "Do you want to see a heatmap of popular booking times?",
+        "Should the dashboard show cancellation rate as a percentage?",
+        "Do you want upcoming bookings listed on the dashboard?"
+      ],
+      "designNotes": "4 metric cards at top (upcoming count, this week total, this month total, cancellation rate). Heatmap grid showing busiest days/times. Popular event types bar chart. Upcoming bookings list with guest name and time."
+    }
+  ],
+  "design": {
+    "colorPalette": "Professional — indigo (#4F46E5) primary, white background, green for confirmed, amber for pending, red for cancelled, light blue for available slots",
+    "typography": "Geist sans-serif",
+    "mood": "Professional, trustworthy, clean scheduling experience"
+  },
+  "what_you_build": "A booking and scheduling app with public booking pages, availability management, calendar sync, and confirmation emails. Replaces Calendly, Cal.com, and Acuity Scheduling.",
+  "starter_prompt": "I want to build a booking and scheduling app using the WaymakerOS Booking & Scheduling blueprint. Use host_blueprint_get with blueprint_id \"booking-scheduler\" to get the full blueprint, then guide me through building it.",
+  "seo_title": "Booking & Scheduling App Template — Build with AI | WaymakerOS",
+  "seo_description": "Build a custom booking and scheduling app with public booking pages, calendar sync, and confirmation emails. Replaces Calendly — built on your data, in your workspace.",
+  "seo_keywords": ["booking app template", "scheduling app builder", "calendly alternative open source", "appointment booking system"]
+}
