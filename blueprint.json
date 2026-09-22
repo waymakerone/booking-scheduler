@@ -4,11 +4,28 @@
   "description": "Let customers book meetings from a public page, sync to Commander Calendar, and send confirmation emails — powered by Commander Calendar, Email, Contacts, and Automations. Replaces Calendly, Cal.com, and Acuity Scheduling.",
   "category": "tool",
   "framework": "react",
-  "tags": ["react", "typescript", "booking", "scheduling", "calendar", "appointments", "meetings", "availability"],
+  "tags": [
+    "react",
+    "typescript",
+    "booking",
+    "scheduling",
+    "calendar",
+    "appointments",
+    "meetings",
+    "availability"
+  ],
   "is_featured": true,
   "difficulty": "intermediate",
   "estimated_time": "3-4 hours",
-  "commander_tools": ["Calendar", "Email", "Contacts", "Forms", "Tables", "Automations", "Connections"],
+  "commander_tools": [
+    "Calendar",
+    "Email",
+    "Contacts",
+    "Forms",
+    "Tables",
+    "Automations",
+    "Connections"
+  ],
   "app_type": "cx+ex",
   "sections": [
     {
@@ -81,5 +98,13 @@
   "starter_prompt": "I want to build a booking and scheduling app using the WaymakerOS Booking & Scheduling blueprint. Use host_blueprint_get with blueprint_id \"booking-scheduler\" to get the full blueprint, then guide me through building it.",
   "seo_title": "Booking & Scheduling App Template — Build with AI | WaymakerOS",
   "seo_description": "Build a custom booking and scheduling app with public booking pages, calendar sync, and confirmation emails. Replaces Calendly — built on your data, in your workspace.",
-  "seo_keywords": ["booking app template", "scheduling app builder", "calendly alternative open source", "appointment booking system"]
+  "seo_keywords": [
+    "booking app template",
+    "scheduling app builder",
+    "calendly alternative open source",
+    "appointment booking system"
+  ],
+  "topics": [
+    "operations"
+  ]
 }
